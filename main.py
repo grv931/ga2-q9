@@ -15,8 +15,8 @@ app.add_middleware(
 )
 
 # ===== CONFIG =====
-TOTAL_ORDERS = 50      # Replace with your assigned T (40-60)
-RATE_LIMIT = 15        # Replace with your assigned R (15-20)
+TOTAL_ORDERS = 60     # Replace with your assigned T (40-60)
+RATE_LIMIT = 17       # Replace with your assigned R (15-20)
 WINDOW = 10            # seconds
 
 # ===== Idempotency =====
